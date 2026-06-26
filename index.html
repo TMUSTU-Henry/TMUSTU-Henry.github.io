@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="李一亨的雙語個人電子名片，台北醫學大學公共衛生學系大一新生。">
+  <title>李一亨 | Public Health Student</title>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a class="brand magnetic" href="#home" aria-label="回到首頁">
+      <span class="brand-mark">李</span>
+      <span data-i18n="brand">李一亨</span>
+    </a>
+    <nav class="nav-links" aria-label="主要導覽">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#focus" data-i18n="navFocus">學習方向</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+    <div class="actions">
+      <button class="icon-btn magnetic" id="themeToggle" type="button" aria-label="切換深淺色主題">
+        <span class="sun">☀</span>
+        <span class="moon">●</span>
+      </button>
+      <button class="pill-btn magnetic" id="langToggle" type="button" aria-label="切換語言">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow reveal" data-i18n="heroEyebrow">台北醫學大學 · 公共衛生學系 · 大一新生</p>
+        <h1 class="hero-title reveal">
+          <span data-i18n="heroName">李一亨</span>
+          <span class="gradient-text" data-i18n="heroTitle">用科學理解健康，用行動照顧人群。</span>
+        </h1>
+        <p class="hero-desc reveal" data-i18n="heroDesc">我正在公共衛生的起點學習流行病學、健康促進與資料分析，希望把課堂知識轉化為更乾淨、更安全、更友善的生活環境。</p>
+        <div class="hero-buttons reveal">
+          <a class="primary-btn magnetic" href="#contact" data-i18n="ctaContact">聯絡我</a>
+          <a class="secondary-btn magnetic" href="#focus" data-i18n="ctaExplore">查看學習方向</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-label="公共衛生個人視覺卡片">
+        <div class="health-card">
+          <div class="card-header">
+            <span data-i18n="cardLabel">Student Health Profile</span>
+            <b>TMU</b>
+          </div>
+          <div class="clean-avatar" role="img" aria-label="李一亨的清爽抽象頭像">
+            <div class="avatar-badge">PH</div>
+          </div>
+          <div class="vital-list">
+            <div>
+              <span data-i18n="dashMajor">主修</span>
+              <strong data-i18n="dashMajorValue">公共衛生</strong>
+            </div>
+            <div>
+              <span data-i18n="dashGrade">年級</span>
+              <strong data-i18n="dashGradeValue">大一</strong>
+            </div>
+            <div>
+              <span data-i18n="dashGoal">關注</span>
+              <strong data-i18n="dashGoalValue">健康促進</strong>
+            </div>
+          </div>
+        </div>
+        <div class="floating-chip chip-a">EPI</div>
+        <div class="floating-chip chip-b">DATA</div>
+        <div class="floating-chip chip-c">HEALTH</div>
+      </div>
+    </section>
+
+    <section class="section marquee-section" aria-label="興趣跑馬燈">
+      <div class="marquee">
+        <div class="marquee-track">
+          <span data-i18n="tag1">流行病學</span><span data-i18n="tag2">健康促進</span><span data-i18n="tag3">環境衛生</span><span data-i18n="tag4">資料分析</span><span data-i18n="tag5">社區關懷</span>
+          <span data-i18n="tag1">流行病學</span><span data-i18n="tag2">健康促進</span><span data-i18n="tag3">環境衛生</span><span data-i18n="tag4">資料分析</span><span data-i18n="tag5">社區關懷</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section split" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="aboutEyebrow">關於我</p>
+        <h2 data-i18n="aboutTitle">一位正在建立公衛視角的新鮮人。</h2>
+      </div>
+      <div class="about-grid">
+        <article class="glass-card reveal tilt-card">
+          <span class="card-number">01</span>
+          <h3 data-i18n="aboutCard1Title">對健康不只看個人</h3>
+          <p data-i18n="aboutCard1Body">我關心疾病如何被生活環境、教育資源、飲食習慣與社會支持影響，期待學會用系統性的方式理解健康。</p>
+        </article>
+        <article class="glass-card reveal tilt-card">
+          <span class="card-number">02</span>
+          <h3 data-i18n="aboutCard2Title">喜歡把資料說清楚</h3>
+          <p data-i18n="aboutCard2Body">目前正在培養統計與資料視覺化能力，希望未來能把研究結果轉成一般人也能理解的資訊。</p>
+        </article>
+        <article class="glass-card reveal tilt-card">
+          <span class="card-number">03</span>
+          <h3 data-i18n="aboutCard3Title">從校園開始實踐</h3>
+          <p data-i18n="aboutCard3Body">想參與健康宣導、社區服務與校園衛生議題，從身邊的小觀察累積真正有用的行動經驗。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section showcase" id="focus">
+      <div class="section-heading center reveal">
+        <p class="eyebrow" data-i18n="workEyebrow">學習方向</p>
+        <h2 data-i18n="workTitle">大一開始，我想把基礎打乾淨。</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <time>01</time>
+          <h3 data-i18n="work1Title">流行病學入門</h3>
+          <p data-i18n="work1Body">學習如何觀察疾病分布、判讀風險因子，理解健康事件背後的族群脈絡。</p>
+        </article>
+        <article class="timeline-item reveal">
+          <time>02</time>
+          <h3 data-i18n="work2Title">健康促進與衛教</h3>
+          <p data-i18n="work2Body">練習把專業知識轉換成清楚、友善、可執行的宣導內容，讓健康資訊更容易被使用。</p>
+        </article>
+        <article class="timeline-item reveal">
+          <time>03</time>
+          <h3 data-i18n="work3Title">資料整理與視覺化</h3>
+          <p data-i18n="work3Body">從表格、問卷與公開資料開始，建立整理、分析與呈現公共衛生議題的能力。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section stats-band">
+      <div class="stat reveal">
+        <strong data-count="1">0</strong>
+        <span data-i18n="stat1">大一新生</span>
+      </div>
+      <div class="stat reveal">
+        <strong data-count="4">0</strong>
+        <span data-i18n="stat2">學習主軸</span>
+      </div>
+      <div class="stat reveal">
+        <strong data-count="12">0</strong>
+        <span data-i18n="stat3">想探索的公衛議題</span>
+      </div>
+      <div class="stat reveal">
+        <strong data-count="100">0</strong>
+        <span data-i18n="stat4">保持好奇心</span>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="contact-panel reveal">
+        <p class="eyebrow" data-i18n="contactEyebrow">聯絡我</p>
+        <h2 data-i18n="contactTitle">歡迎一起聊聊校園、公衛與健康生活。</h2>
+        <p data-i18n="contactBody">如果你也對公共衛生、資料分析、健康宣導或台北醫學大學的新鮮人生活感興趣，歡迎與我交流。</p>
+        <div class="contact-links">
+          <a class="magnetic" href="mailto:yiheng.li@example.com">yiheng.li@example.com</a>
+          <a class="magnetic" href="#" aria-label="Instagram">Instagram</a>
+          <a class="magnetic" href="#" aria-label="LINE">LINE</a>
+          <a class="magnetic" href="#" aria-label="LinkedIn">LinkedIn</a>
+          <a class="magnetic" href="#" aria-label="Threads">Threads</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span data-i18n="footer">© 2026 李一亨。台北醫學大學公共衛生學系大一新生電子名片。</span>
+  </footer>
+</body>
+</html>
